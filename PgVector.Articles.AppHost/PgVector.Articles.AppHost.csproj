@@ -1,0 +1,16 @@
+<Project Sdk="Aspire.AppHost.Sdk/13.4.0">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PgVector.Articles\PgVector.Articles.csproj" />
+    <ProjectReference Include="..\PgVector.Articles.ServiceDefaults\PgVector.Articles.ServiceDefaults.csproj" IsAspireProjectResource="false" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>565837e3-22fc-464e-ae06-1a2f16c90d85</UserSecretsId>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,6 @@
+@PgVector.Articles_HostAddress = http://localhost:5072
+
+GET {{PgVector.Articles_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
